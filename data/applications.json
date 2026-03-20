@@ -1,0 +1,95 @@
+{
+  "updatedAt": "2026-03-20T18:04:57.841Z",
+  "applications": [
+    {
+      "id": "fcc6c002-dfcb-49a3-aaba-a7e3fbd2a805",
+      "company": "Unisystech Consulting inc",
+      "role": "software engineer",
+      "status": "Applied",
+      "dateApplied": "2026-03-20",
+      "notes": "",
+      "createdAt": "2026-03-20T18:04:57.835Z",
+      "updatedAt": "2026-03-20T18:04:57.835Z"
+    },
+    {
+      "id": "4e73366b-c14f-4eb8-9473-5019a5ef64f9",
+      "company": "Ebay canada",
+      "role": "software engineer",
+      "status": "Applied",
+      "dateApplied": "2026-03-20",
+      "notes": "",
+      "createdAt": "2026-03-20T18:04:24.963Z",
+      "updatedAt": "2026-03-20T18:04:24.963Z"
+    },
+    {
+      "id": "55f3279d-28f7-4055-a1b7-e3285d4c0579",
+      "company": "Elumind Centres",
+      "role": "Software Developer",
+      "status": "Applied",
+      "dateApplied": "2026-03-19",
+      "notes": "",
+      "createdAt": "2026-03-20T17:55:46.598Z",
+      "updatedAt": "2026-03-20T17:55:46.598Z"
+    },
+    {
+      "id": "e7cbb646-6b5b-4d22-bee2-c951b4cee51a",
+      "company": "Crossing Hurdles",
+      "role": "Javascript Developer",
+      "status": "Applied",
+      "dateApplied": "2026-03-19",
+      "notes": "",
+      "createdAt": "2026-03-20T17:50:30.021Z",
+      "updatedAt": "2026-03-20T17:50:30.021Z"
+    },
+    {
+      "id": "1c65ec81-bcd2-4051-b9d4-0deddb193824",
+      "company": "Rentsync",
+      "role": "Front-End Developer",
+      "status": "Applied",
+      "dateApplied": "2026-03-19",
+      "notes": "",
+      "createdAt": "2026-03-20T17:50:03.637Z",
+      "updatedAt": "2026-03-20T17:50:03.637Z"
+    },
+    {
+      "id": "5c8942cf-e1d6-408d-96dc-48117e432225",
+      "company": "Hootsuite",
+      "role": "Junior Software Developer, DevOps",
+      "status": "Applied",
+      "dateApplied": "2026-03-19",
+      "notes": "",
+      "createdAt": "2026-03-20T17:48:20.434Z",
+      "updatedAt": "2026-03-20T17:49:45.867Z"
+    },
+    {
+      "id": "7fde9a92-798a-43b2-84d3-2ef642541205",
+      "company": "D2L",
+      "role": "Software Developer",
+      "status": "Applied",
+      "dateApplied": "2026-03-20",
+      "notes": "",
+      "createdAt": "2026-03-20T17:47:38.163Z",
+      "updatedAt": "2026-03-20T17:47:38.163Z"
+    },
+    {
+      "id": "d3ab54e0-41c2-43c9-a93c-e567444cf25f",
+      "company": "Hootsuite",
+      "role": "Junior Software Developer",
+      "status": "Applied",
+      "dateApplied": "2026-03-19",
+      "notes": "",
+      "createdAt": "2026-03-20T17:46:51.283Z",
+      "updatedAt": "2026-03-20T17:46:51.283Z"
+    },
+    {
+      "id": "99b81648-03c9-44a1-adfb-c47569797bf7",
+      "company": "Nubank",
+      "role": "software engineer",
+      "status": "Applied",
+      "dateApplied": "2026-03-19",
+      "notes": "",
+      "createdAt": "2026-03-20T17:46:18.386Z",
+      "updatedAt": "2026-03-20T17:46:18.386Z"
+    }
+  ]
+}

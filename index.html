@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Job Application Tracker</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="app">
+      <header class="page-header">
+        <p class="eyebrow">Job Application Tracker</p>
+        <h1>Keep your applications in one simple list.</h1>
+        <p class="page-copy">
+          Add the basics, update the status, and come back later. When you run
+          the local server, your applications are saved to a JSON file on this
+          computer.
+        </p>
+        <div class="storage-banner" id="storage-banner">
+          <p class="storage-banner__label">Save status</p>
+          <p class="storage-banner__status" id="storage-status">
+            Checking for local file storage...
+          </p>
+          <p class="storage-banner__detail" id="storage-detail"></p>
+        </div>
+      </header>
+
+      <main class="layout">
+        <section class="panel panel--form">
+          <div class="panel__header">
+            <div>
+              <h2 id="form-heading">Add application</h2>
+              <p class="panel__copy">Only the details you actually need.</p>
+            </div>
+            <button class="button button--secondary hidden" id="cancel-edit-button" type="button">
+              Cancel
+            </button>
+          </div>
+
+          <form id="application-form" class="application-form">
+            <input type="hidden" id="application-id" />
+
+            <label>
+              Company
+              <input id="company" name="company" type="text" placeholder="Company name" required />
+            </label>
+
+            <label>
+              Role
+              <input id="role" name="role" type="text" placeholder="Role title" required />
+            </label>
+
+            <div class="form-row">
+              <label>
+                Status
+                <select id="status" name="status">
+                  <option value="Applied">Applied</option>
+                  <option value="Interview">Interview</option>
+                  <option value="Offer">Offer</option>
+                  <option value="Rejected">Rejected</option>
+                  <option value="Withdrawn">Withdrawn</option>
+                </select>
+              </label>
+
+              <label>
+                Date Applied
+                <input id="dateApplied" name="dateApplied" type="date" />
+              </label>
+            </div>
+
+            <label>
+              Notes
+              <textarea
+                id="notes"
+                name="notes"
+                rows="4"
+                placeholder="Optional notes"
+              ></textarea>
+            </label>
+
+            <div class="form-actions">
+              <button class="button button--primary" id="submit-button" type="submit">
+                Save
+              </button>
+              <button class="button button--secondary" type="reset">Clear</button>
+            </div>
+          </form>
+        </section>
+
+        <section class="panel panel--list">
+          <div class="panel__header panel__header--stack">
+            <div>
+              <h2>Applications</h2>
+              <p class="panel__copy" id="results-count">0 applications</p>
+            </div>
+
+            <div class="controls">
+              <label>
+                Search
+                <input
+                  id="search-input"
+                  type="search"
+                  placeholder="Search company or role"
+                />
+              </label>
+
+              <label>
+                Status
+                <select id="status-filter">
+                  <option value="All">All</option>
+                </select>
+              </label>
+            </div>
+          </div>
+
+          <div class="application-list" id="application-list"></div>
+
+          <div class="empty-state hidden" id="empty-state">
+            <h3>No applications yet</h3>
+            <p>Add your first one on the left to get started.</p>
+          </div>
+        </section>
+      </main>
+    </div>
+
+    <template id="application-card-template">
+      <article class="application-card">
+        <div class="application-card__content">
+          <div class="application-card__top">
+            <div>
+              <h3 class="application-card__company"></h3>
+              <p class="application-card__role"></p>
+            </div>
+            <span class="status-pill"></span>
+          </div>
+
+          <p class="application-card__meta"></p>
+          <p class="application-card__notes hidden"></p>
+        </div>
+
+        <div class="application-card__actions">
+          <button class="button button--secondary action-edit" type="button">Edit</button>
+          <button class="button button--danger action-delete" type="button">Delete</button>
+        </div>
+      </article>
+    </template>
+
+    <script src="./app.js"></script>
+  </body>
+</html>
